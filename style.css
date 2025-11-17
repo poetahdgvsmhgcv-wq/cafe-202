@@ -1,0 +1,149 @@
+/* ======= ESTILO GERAL ======= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f3ed;
+  color: #ebc14d;
+}
+
+/* ======= CABEÇALHO ======= */
+header {
+  background-color:  #f8f8f7f3;
+  color: rgb(221, 187, 92);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  font-style: italic;
+  margin-top: 0.3rem;
+}
+
+/* ======= CONTEÚDO PRINCIPAL ======= */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* ======= SEÇÕES ======= */
+section {
+  margin-bottom: 2.5rem;
+}
+
+section h2 {
+  border-left: 6px solid #d8c661;
+  padding-left: 10px;
+  color: #e9ce58;
+}
+
+/* ======= GRADE DE ITENS ======= */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* ======= CARDS ======= */
+.card {
+  background: rgb(248, 214, 102);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 0.8rem 0 0.4rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #6b4f44;
+}
+
+.card strong {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 1.1rem;
+  color: #4b3832;
+}
+
+/* ======= RODAPÉ ======= */
+footer {
+  background-color: #020101;
+  color: #f1e860;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f5f0;
+  color: #4b3832;
+  margin: 0;
+  padding: 0;
+}
+h1, h2, h3 {
+  color: #3e2723;
+}
+button, .btn {
+  background-color: #8d6e63;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #a1887f;
+  transform: scale(1.05);
+}
+header {
+  background-color: #6f4e37;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('images/cafeteria.jpg') no-repeat center/cover;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+body {
+  background-color: #f9f5f0; /* cor base */
+  background-image: url('cafeeeee.webp'); /* caminho da sua imagem */
+  background-repeat: repeat;
+  background-size: 150px; /* ajuste conforme o tamanho do grão */
+  opacity: 0.95; /* transparência geral do body */
+}
+
+
